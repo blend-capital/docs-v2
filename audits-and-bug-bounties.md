@@ -37,4 +37,4 @@ The blend community is also offering bug bounties. Those are listed here:
       * Low 1,000 BLND
       * Payout amounts within ranges are up to the discretion of Markus
     * Contact Info:
-      * Twitter: [https://x.com/markus\_0\_](https://x.com/markus_0_)
+      * Twitter: [https://x.com/markus\_](https://x.com/markus_)
