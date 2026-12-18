@@ -29,12 +29,15 @@ The blend community is also offering bug bounties. Those are listed here:
       * High: Vulnerabilities that may result in a loss of user funds but are potentially difficult to exploit.
       * Medium: Vulnerabilities that may result in denial of service scenarios or degraded usability.
       * Low: Low probability vulnerabilities, which are still exploitable but require extenuating circumstances or undue risk.
-      * Info: Best practices to mitigate future security risks. These are classified as general findings.
+      * Info: Best practices to mitigate future security risks. These are classified as general findings.<br>
     * Payouts:
       * Critical: 500,000 to 2,000,000 BLND
       * High: 100,000 to 500,000 BLND
       * Medium 10,000 BLND
       * Low 1,000 BLND
-      * Payout amounts within ranges are up to the discretion of Markus
+      * Payout amounts within ranges are up to the discretion of Markus<br>
     * Contact Info:
-      * Twitter: [https://x.com/markus\_](https://x.com/markus_)
+      * Email: gm@script3.io\
+        \
+        NOTE: Any public disclosure or posts about findings, severity, or FUD will disqualify bug bounty hunters from any reward.\
+        <br>
